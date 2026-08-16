@@ -1,0 +1,5 @@
+error: #[derive(Route)] 只能用于枚举类型
+ --> tests/compile_fail/route_on_struct.rs:5:8
+  |
+5 | struct NotAnEnum;
+  |        ^^^^^^^^^

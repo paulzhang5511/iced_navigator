@@ -1,0 +1,5 @@
+error: #[derive(Page)] 需要指定 `#[page(message = YourMessageType)]` 属性
+ --> tests/compile_fail/page_missing_message_attr.rs:5:8
+  |
+5 | struct MissingMessage;
+  |        ^^^^^^^^^^^^^^

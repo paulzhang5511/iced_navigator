@@ -1,0 +1,9 @@
+[package]
+name = "demo_app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced_navigator = { path = "../../iced_navigator" }
+iced_navigator_macros = { path = "../../iced_navigator_macros" }
+iced = "0.14"

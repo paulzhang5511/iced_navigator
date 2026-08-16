@@ -1,0 +1,28 @@
+[package]
+name = "iced_navigator"
+version = "0.3.1"
+edition = "2024"
+description = "MVU-native navigation and page management framework for iced applications"
+license = "MIT"
+
+[dependencies]
+iced = "0.14"
+thiserror = "2"
+uuid = { version = "1", features = ["v4"] }
+parking_lot = "0.12"
+iced_navigator_macros = { path = "../iced_navigator_macros" }
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "navigator_bench"
+harness = false
+
+[[bench]]
+name = "eventbus_bench"
+harness = false
+
+[[bench]]
+name = "cache_bench"
+harness = false

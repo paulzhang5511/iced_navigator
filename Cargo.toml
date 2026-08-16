@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "iced_navigator",
+    "iced_navigator_macros",
+    "examples/demo_app",
+]
+resolver = "2"
